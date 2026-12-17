@@ -4,7 +4,7 @@ A near-real-time data warehouse for a pharmaceutical distribution client, built 
 
 > This repository holds the architecture and design notes only. It contains no client data, and the client is not named.
 
-![Architecture diagram](docs/V2AU.jpg)
+![Architecture diagram](Docs/V2AU.jpg)
 
 ## What it does
 
